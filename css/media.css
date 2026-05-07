@@ -1,0 +1,782 @@
+/*Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .main-header {
+        padding: 12px 0;
+        background: rgba(10, 10, 10, 0.95);
+    }
+
+    .header-flex {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--gold);
+        border: none;
+        color: black;
+        font-size: 1.2rem;
+        width: 40px;
+        height: 40px;
+        border-radius: 3px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .mobile-menu-btn:hover {
+        background: #B8860B;
+        transform: scale(1.05);
+    }
+
+    .desktop-nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: rgba(20, 20, 20, 0.98);
+        padding: 15px 0;
+        z-index: 999;
+    }
+
+    .desktop-nav.active {
+        display: flex;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.75rem !important;
+        padding: 12px 20px;
+        border-bottom: 1px solid #333;
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .desktop-nav a:hover {
+        background: rgba(212, 175, 55, 0.1);
+        color: var(--gold);
+    }
+
+    .nav-cta {
+        background: var(--gold) !important;
+        color: black !important;
+        margin: 10px 15px !important;
+        border-radius: 3px !important;
+        border: none !important;
+    }
+
+    .logo {
+        font-size: 1.1rem;
+        white-space: nowrap;
+        flex: 1;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+        margin: 15px 0;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+        margin-bottom: 25px;
+    }
+
+    .btn-gold, .btn-glass {
+        padding: 12px 20px;
+        font-size: 0.75rem;
+        margin-right: 10px;
+        margin-bottom: 10px;
+        display: inline-block;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-gold, .btn-glass {
+        margin-right: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .experience-badge {
+        padding: 20px;
+    }
+
+    .experience-badge h3 {
+        font-size: 1.8rem;
+    }
+
+    .fleet-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .fleet-card img {
+        height: 180px;
+    }
+
+    .fleet-info {
+        padding: 20px;
+    }
+
+    .specs {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-box {
+        padding: 25px 20px;
+    }
+
+    .service-icon {
+        font-size: 2rem;
+    }
+
+    .service-box h3 {
+        font-size: 1.2rem;
+    }
+
+    .booking-wrapper {
+        flex-direction: column;
+    }
+
+    .booking-map {
+        border-left: none;
+        border-top: 1px solid #333;
+        min-height: 250px;
+        font-size: 1.5rem;
+    }
+
+    .booking-form {
+        padding: 30px 20px;
+    }
+
+    .input-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .field {
+        width: 100%;
+    }
+
+    .btn-book {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+
+    .stat-item h2 {
+        font-size: 2.5rem;
+    }
+
+    .stat-item i {
+        font-size: 2rem;
+    }
+
+    .stat-item p {
+        font-size: 0.7rem;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 30px 20px;
+    }
+
+    .pro-footer {
+        padding: 40px 0;
+        margin-top: 50px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .bottom-flex {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .policy-links a {
+        margin-left: 10px;
+    }
+}
+
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .main-header {
+        padding: 15px 0;
+        background: rgba(10, 10, 10, 0.95);
+    }
+
+    .header-flex {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--gold);
+        border: none;
+        color: black;
+        font-size: 1rem;
+        width: 38px;
+        height: 38px;
+        border-radius: 3px;
+        cursor: pointer;
+    }
+
+    .desktop-nav {
+        display: none;
+        position: absolute;
+        top: 55px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        background: rgba(20, 20, 20, 0.98);
+        padding: 10px 0;
+        z-index: 999;
+    }
+
+    .desktop-nav.active {
+        display: flex;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.75rem !important;
+        padding: 10px 20px;
+        border-bottom: 1px solid #333;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+        flex: 1;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .btn-gold, .btn-glass {
+        padding: 12px 25px;
+        font-size: 0.8rem;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .about-text h2 {
+        font-size: 2rem;
+    }
+
+    .feat-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .services-grid, .fleet-grid {
+        grid-template-columns: 1fr; /* 1 column on mobile */
+    }
+
+    .footer-top-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .booking-wrapper {
+        flex-direction: column;
+    }
+
+    .booking-map {
+        height: 250px;
+        border-left: none;
+        border-top: 1px solid #333;
+    }
+
+    .fleet-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .service-box {
+        padding: 30px 25px;
+    }
+
+    .booking-wrapper {
+        flex-direction: column;
+    }
+
+    .booking-map {
+        min-height: 280px;
+        font-size: 1.8rem;
+        border-left: none;
+        border-top: 1px solid #333;
+    }
+
+    .booking-form {
+        padding: 40px 30px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .bottom-flex {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .main-header {
+        padding: 20px 0;
+        background: rgba(10, 10, 10, 0.95);
+    }
+
+    .header-flex {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex !important;
+        gap: 20px;
+        position: static !important;
+        background: transparent !important;
+        padding: 0 !important;
+        flex-direction: row !important;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.8rem !important;
+        padding: 0 !important;
+        border-bottom: none !important;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        max-width: 500px;
+    }
+
+    .btn-gold, .btn-glass {
+        padding: 14px 30px;
+        font-size: 0.85rem;
+    }
+    .container {
+        padding: 0 30px;
+    }
+
+    .about-flex {
+        flex-direction: column; /* Image and text will stack vertically */
+        gap: 80px;
+        text-align: center;
+    }
+
+    .about-text h2 {
+        font-size: 2.5rem;
+    }
+
+    .about-image img {
+        box-shadow: 15px 15px 0px var(--gold); /* Slightly smaller shadow */
+    }
+
+    .experience-badge {
+        right: 50%;
+        transform: translateX(50%); /* Centers the badge on mobile */
+        bottom: -40px;
+    }
+
+    .services-grid, .fleet-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+    }
+
+    .section-header h2 {
+        font-size: 2.3rem;
+    }
+
+    .fleet-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .fleet-card img {
+        height: 200px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .service-box {
+        padding: 35px 30px;
+    }
+
+    .booking-wrapper {
+        flex-direction: column;
+    }
+
+    .booking-map {
+        min-height: 300px;
+        border-left: none;
+        border-top: 1px solid #333;
+    }
+
+    .booking-form {
+        padding: 45px 35px;
+    }
+
+    .input-row {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .field {
+        flex: 1;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-card {
+        padding: 40px;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .bottom-flex {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .container {
+        max-width: 960px;
+        padding: 0 35px;
+    }
+
+    .main-header {
+        padding: 22px 0;
+        background: transparent;
+    }
+
+    .header-flex {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex !important;
+        gap: 25px;
+        position: static !important;
+        background: transparent !important;
+        padding: 0 !important;
+        flex-direction: row !important;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.8rem;
+        padding: 0 !important;
+        border-bottom: none !important;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .hero-content h1 {
+        font-size: 3.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+        max-width: 550px;
+    }
+
+    .btn-gold, .btn-glass {
+        padding: 15px 35px;
+        font-size: 0.9rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .fleet-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .booking-wrapper {
+        flex-direction: row;
+    }
+
+    .booking-map {
+        border-left: 1px solid #333;
+        border-top: none;
+    }
+
+    .booking-form {
+        padding: 50px;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 45px;
+    }
+
+    .bottom-flex {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .container {
+        max-width: 1140px;
+        padding: 0 40px;
+    }
+
+    .main-header {
+        padding: 25px 0;
+        background: transparent;
+    }
+
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex !important;
+        gap: 35px;
+        position: static !important;
+        background: transparent !important;
+        padding: 0 !important;
+        flex-direction: row !important;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.9rem;
+        padding: 0 !important;
+        border-bottom: none !important;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .hero-content h1 {
+        font-size: 4.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.15rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.8rem;
+    }
+
+    .fleet-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: 50px;
+    }
+}
+
+/* Extra large devices (large desktops, 1400px and up)*/
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1300px;
+        padding: 0 40px;
+    }
+
+    .main-header {
+        padding: 25px 0;
+        background: transparent;
+    }
+
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex !important;
+        gap: 35px;
+        position: static !important;
+        background: transparent !important;
+        padding: 0 !important;
+        flex-direction: row !important;
+    }
+
+    .desktop-nav a {
+        margin-left: 0 !important;
+        font-size: 0.9rem;
+        padding: 0 !important;
+        border-bottom: none !important;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .hero-content h1 {
+        font-size: 5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .section-header h2 {
+        font-size: 3rem;
+    }
+
+    .fleet-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .footer-top-grid {
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: 50px;
+    }
+}
